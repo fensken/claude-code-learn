@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ui.shadcn.com)",
+      "WebFetch(domain:shadcn.com)",
+      "WebFetch(domain:create.shadcn.com)",
+      "WebSearch",
+      "WebFetch(domain:ui.elevenlabs.io)",
+      "Bash(bun add:*)",
+      "Bash(npx tsc:*)",
+      "Bash(bun run tsc:*)",
+      "Bash(bun run build:*)",
+      "WebFetch(domain:vidstack.io)"
+    ]
+  }
+}
